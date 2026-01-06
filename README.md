@@ -1,6 +1,5 @@
 # Court-Dynamics-Project-By-GhostBusters---323281
 
-# CourtDynamics-GroupGhostbusters-315881
 Court Dynamics: Unsupervised Discovery of NBA Player Roles
 
 Team Members
